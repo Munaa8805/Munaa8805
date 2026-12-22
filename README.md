@@ -26,6 +26,7 @@
 
 <p align="center">
   <a href="#about-me">About</a> ·
+  <a href="#experience">Experience</a> ·
   <a href="#tech-stack">Stack</a> ·
   <a href="#featured-projects">Projects</a> ·
   <a href="#github-stats">Stats</a> ·
@@ -40,11 +41,39 @@
 
 I'm a **full-stack developer in Calgary, Canada** who builds web apps, mobile apps, and the APIs behind them.
 
+I came to software from geology. After more than ten years in coal geology, mineral exploration and mine planning, I moved into front-end development in 2019 and worked professionally on **e-commerce products** at two startups in Mongolia before relocating to Canada.
+
 I started on GitHub in 2019 with small vanilla JavaScript projects like calculators, dice games and geolocation demos. From there I moved into **React** front ends, then **PHP and Laravel** applications, and later **Node.js/Express REST APIs** with JWT auth, file uploads, rate limiting and security middleware. Today I build end to end. I put a **Next.js or React** client on top of an API I wrote myself, and I ship **mobile apps with React Native (Expo) and Flutter**.
 
 - **What I enjoy building:** e-commerce flows, booking and listing platforms, and productivity apps. These are products with real users, real data, and a clear "done."
 - **How I work:** I write clean, layered code (controllers, models, routes; repositories and providers on mobile), I harden APIs by default, and I use AI-assisted tools like Claude Code to move faster without losing quality.
 - **Where I'm heading:** I want to grow as a product-minded full-stack engineer who can take a feature from database schema to App Store build.
+
+<br />
+
+## Experience
+
+<table>
+  <tr>
+    <td width="190" valign="top"><b>Jun 2022 – Aug 2023</b></td>
+    <td>
+      <b>Front-end Developer · E-Bazaar Trade LLC</b> (B2B e-commerce startup, Mongolia)<br />
+      Maintained the front-end codebases of two web applications, built and tested React components, integrated REST APIs, and worked with designers and back-end developers on responsive, accessible interfaces. See <a href="https://ebazaar.mn/">ebazaar.mn</a>.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Sep 2019 – May 2022</b></td>
+    <td>
+      <b>Front-end Developer · Cody LLC</b> (e-commerce startup, Mongolia)<br />
+      Turned UI/UX designs into responsive, interactive interfaces with HTML, CSS, JavaScript and React, and fixed front-end issues to improve functionality and usability.
+    </td>
+  </tr>
+</table>
+
+- **Before software (2008 – 2019):** Geologist in Mongolia at Polaris Engineering Consulting, SouthGobi Sands, MCS Holding and Adamas Mining, working on exploration programs, geological databases and resource modeling.
+- **In Canada (2023 – present):** Landscaping and construction in Vancouver and Calgary, including leading crews as a landscape foreman.
+- **Education:** B.Sc. in Geology, National University of Mongolia (2004 – 2008)
+- **Courses:** AWS Essentials (Fibo Cloud) · React Native: Practical Guide (Udemy) · Node.js API Masterclass with Express & MongoDB (Udemy)
 
 <br />
 
@@ -89,6 +118,10 @@ I started on GitHub in 2019 with small vanilla JavaScript projects like calculat
       <img src="https://img.shields.io/badge/Claude%20Code-0d1117?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
     </td>
   </tr>
+  <tr>
+    <td><b>Geology &amp; CAD</b></td>
+    <td>Geovia Minex · AutoCAD · ArcMap</td>
+  </tr>
 </table>
 
 <br />
@@ -98,12 +131,12 @@ I started on GitHub in 2019 with small vanilla JavaScript projects like calculat
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://calgarycleaningservices.vercel.app"><img src="./assets/projects/chinook-clean.jpg" alt="Chinook Clean Co. homepage screenshot" width="100%" /></a>
+      <a href="https://cleaning.munaa.dev"><img src="./assets/projects/chinook-clean.jpg" alt="Chinook Clean Co. homepage screenshot" width="100%" /></a>
       <h3>Chinook Clean Co.</h3>
       <p>Marketing and booking site for a Calgary home and office cleaning business. Visitors can compare services, see prices up front and book a clean in a couple of steps.</p>
       <p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Tailwind CSS v4</code> <code>Motion</code></p>
       <p>
-        <a href="https://calgarycleaningservices.vercel.app"><b>Live demo</b></a> ·
+        <a href="https://cleaning.munaa.dev"><b>Live demo</b></a> ·
         <a href="https://github.com/Munaa8805/claude_projects/tree/main/calgary_cleaning_services">Source</a>
       </p>
     </td>
@@ -140,12 +173,12 @@ I started on GitHub in 2019 with small vanilla JavaScript projects like calculat
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://property-selling-nine.vercel.app"><img src="./assets/projects/property-selling.jpg" alt="Property Selling homepage screenshot" width="100%" /></a>
+      <a href="https://properties.munaa.dev"><img src="./assets/projects/property-selling.jpg" alt="Property Selling homepage screenshot" width="100%" /></a>
       <h3>Property Selling</h3>
       <p>Server-rendered real-estate listing site with property search, image uploads, and cookie-based JWT auth. Helmet, rate limiting, HPP, XSS and NoSQL-injection sanitization protect it.</p>
       <p><code>Node.js</code> <code>Express</code> <code>Pug</code> <code>MongoDB</code> <code>Multer</code> <code>JWT</code></p>
       <p>
-        <a href="https://property-selling-nine.vercel.app"><b>Live demo</b></a> ·
+        <a href="https://properties.munaa.dev"><b>Live demo</b></a> ·
         <a href="https://github.com/Munaa8805/property-selling">Source</a>
       </p>
     </td>
@@ -157,6 +190,28 @@ I started on GitHub in 2019 with small vanilla JavaScript projects like calculat
       <p>
         <a href="https://github.com/Munaa8805/router-profile"><b>Frontend</b></a> ·
         <a href="https://github.com/Munaa8805/router-backend">CMS backend</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://modun-electronics.vercel.app"><img src="./assets/projects/modun-electronics.jpg" alt="Modun Electronics homepage screenshot" width="100%" /></a>
+      <h3>Modun Electronics</h3>
+      <p>Online electronics store with shopping by category, featured deals, product pages and sign-in. An admin dashboard for the catalogue and orders is on the roadmap.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Zod</code></p>
+      <p>
+        <a href="https://modun-electronics.vercel.app"><b>Live demo</b></a> ·
+        <a href="https://github.com/Munaa8805/claude_projects/tree/main/modun_electronics">Source</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://forecourt-flame.vercel.app"><img src="./assets/projects/forecourt.jpg" alt="Forecourt homepage screenshot" width="100%" /></a>
+      <h3>Forecourt</h3>
+      <p>Used-car dealership storefront where buyers reserve a car with a $500 refundable deposit, book a test drive and check out. It has filters, a finance calculator and a hold countdown.</p>
+      <p><code>React</code> <code>React Router</code> <code>Context API</code> <code>Vite</code></p>
+      <p>
+        <a href="https://forecourt-flame.vercel.app"><b>Live demo</b></a> ·
+        <a href="https://github.com/Munaa8805/claude_projects/tree/main/car_selling">Source</a>
       </p>
     </td>
   </tr>
@@ -208,7 +263,7 @@ More of my own work, grouped by what it shows. **[Browse all my original reposit
     <th align="left">What it is</th>
   </tr>
   <tr>
-    <td rowspan="3"><b>REST APIs</b></td>
+    <td rowspan="4"><b>REST APIs</b></td>
     <td><a href="https://github.com/Munaa8805/natural-tour-restapi">natural-tour-restapi</a></td>
     <td>Tours API with JWT auth, Cloudinary uploads and scheduled jobs · <code>Express</code> <code>MongoDB</code></td>
   </tr>
@@ -221,6 +276,10 @@ More of my own work, grouped by what it shows. **[Browse all my original reposit
     <td>REST API built with Laravel · <code>PHP</code> <code>Laravel</code></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/Munaa8805/electric-store-restapi">electric-store-restapi</a></td>
+    <td>Electronics shop API with JWT auth, Zod validation and its own docs page (<a href="https://electric-store-restapi.vercel.app">live</a>) · <code>Express</code> <code>MongoDB</code> <code>Zod</code></td>
+  </tr>
+  <tr>
     <td rowspan="2"><b>Mobile</b></td>
     <td><a href="https://github.com/Munaa8805/book-app">book-app</a></td>
     <td>Book sharing app with auth, rated book feed and profiles · <code>React Native</code> <code>Expo Router</code></td>
@@ -230,13 +289,25 @@ More of my own work, grouped by what it shows. **[Browse all my original reposit
     <td>Shopping app built on Expo Router · <code>React Native</code> <code>TypeScript</code></td>
   </tr>
   <tr>
-    <td rowspan="2"><b>Web apps</b></td>
+    <td rowspan="5"><b>Web apps</b></td>
     <td><a href="https://github.com/Munaa8805/pet-food">pet-food</a></td>
     <td>Pet food store with Firebase and Gemini AI features · <code>React</code> <code>TypeScript</code> <code>Firebase</code></td>
   </tr>
   <tr>
     <td><a href="https://github.com/Munaa8805/claude_projects">claude_projects</a></td>
     <td>Apps built with AI-assisted workflows: calorie tracker, car marketplace, electronics store and more · <code>Next.js</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Munaa8805/new-ideas">new-ideas</a></td>
+    <td>IdeaHub: capture ideas, organise them into projects and track progress (<a href="https://ideas.munaa.dev">live</a>) · <code>React</code> <code>Express</code> <code>Gemini API</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Munaa8805/friutables">friutables</a></td>
+    <td>Organic fruit and vegetable shop with catalogue, cart and checkout (<a href="https://friutables.onrender.com">live</a>) · <code>Express</code> <code>MongoDB</code> <code>EJS</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Munaa8805/movie-like">movie-like</a></td>
+    <td>Trending movies with ratings and user sign-in (<a href="https://movie-like-dun.vercel.app">live</a>) · <code>Next.js</code> <code>NextAuth</code> <code>MongoDB</code></td>
   </tr>
   <tr>
     <td><b>PHP</b></td>
